@@ -1,0 +1,2 @@
+{"level":"error","datetime":"2026-12-19T06:13:19.354Z","message":"HSM key not found in token","data":"decodeJWTAndExtractHSMKey"}
+{"level":"error","datetime":"2026-12-19T06:13:19.354Z","message":"Access token validation failed","data":"Invalid JWT: \"hsm_key\" missing or token is invalid.","functionName":"decodeJWTAndExtractHSMKey"}
