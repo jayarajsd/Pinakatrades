@@ -123,6 +123,10 @@ pinaka-trades/
 | `npm run test:browser` | Run Playwright-style browser tests |
 | `npm run check` | Svelte type check + server syntax check |
 
+## Contributors
+
+- Jayaraj Sabarad
+
 ## License
 
 This project is private/internal. See the repository for usage terms.
